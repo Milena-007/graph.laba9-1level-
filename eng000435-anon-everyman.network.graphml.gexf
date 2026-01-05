@@ -1,0 +1,1022 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gexf version="1.2" xmlns="http://www.gexf.net/1.2draft" xmlns:viz="http:///www.gexf.net/1.1draft/viz">
+  <meta/>
+  <graph defaultedgetype="undirected">
+    <attributes class="node">
+      <attribute id="Sex" title="Sex" type="string"/>
+      <attribute id="Person group" title="Person group" type="boolean"/>
+      <attribute id="Number of spoken words" title="Number of spoken words" type="integer"/>
+      <attribute id="rawSize" title="rawSize" type="double"/>
+    </attributes>
+    <attributes class="edge">
+      <attribute id="rawWeight" title="rawWeight" type="integer"/>
+    </attributes>
+    <nodes>
+      <node id="messenger" label="Messenger">
+        <attvalues>
+          <attvalue for="Sex" value="UNKNOWN"/>
+          <attvalue for="Person group" value="false"/>
+          <attvalue for="Number of spoken words" value="143"/>
+          <attvalue for="rawSize" value="10.396802325581396"/>
+        </attvalues>
+        <viz:color r="153" g="153" b="153"/>
+        <viz:size value="10.396802325581396"/>
+        <viz:position x="-149.12960815429688" y="-58.73395919799805"/>
+      </node>
+      <node id="god" label="God">
+        <attvalues>
+          <attvalue for="Sex" value="UNKNOWN"/>
+          <attvalue for="Person group" value="false"/>
+          <attvalue for="Number of spoken words" value="370"/>
+          <attvalue for="rawSize" value="11.386627906976745"/>
+        </attvalues>
+        <viz:color r="153" g="153" b="153"/>
+        <viz:size value="11.386627906976745"/>
+        <viz:position x="13.709756851196289" y="-160.2201690673828"/>
+      </node>
+      <node id="death" label="Dethe">
+        <attvalues>
+          <attvalue for="Sex" value="UNKNOWN"/>
+          <attvalue for="Person group" value="false"/>
+          <attvalue for="Number of spoken words" value="569"/>
+          <attvalue for="rawSize" value="12.254360465116278"/>
+        </attvalues>
+        <viz:color r="153" g="153" b="153"/>
+        <viz:size value="12.254360465116278"/>
+        <viz:position x="283.9961853027344" y="111.77986145019531"/>
+      </node>
+      <node id="everyman" label="Everyman">
+        <attvalues>
+          <attvalue for="Sex" value="MALE"/>
+          <attvalue for="Person group" value="false"/>
+          <attvalue for="Number of spoken words" value="2804"/>
+          <attvalue for="rawSize" value="22"/>
+        </attvalues>
+        <viz:color r="153" g="153" b="153"/>
+        <viz:size value="22"/>
+        <viz:position x="88.17218780517578" y="135.98695373535156"/>
+      </node>
+      <node id="fellowship" label="Felawshyp">
+        <attvalues>
+          <attvalue for="Sex" value="UNKNOWN"/>
+          <attvalue for="Person group" value="true"/>
+          <attvalue for="Number of spoken words" value="469"/>
+          <attvalue for="rawSize" value="11.818313953488373"/>
+        </attvalues>
+        <viz:color r="153" g="153" b="153"/>
+        <viz:size value="11.818313953488373"/>
+        <viz:position x="316.6889343261719" y="-57.98255920410156"/>
+      </node>
+      <node id="kindred" label="Kynrede">
+        <attvalues>
+          <attvalue for="Sex" value="UNKNOWN"/>
+          <attvalue for="Person group" value="true"/>
+          <attvalue for="Number of spoken words" value="151"/>
+          <attvalue for="rawSize" value="10.431686046511627"/>
+        </attvalues>
+        <viz:color r="153" g="153" b="153"/>
+        <viz:size value="10.431686046511627"/>
+        <viz:position x="-100.6233139038086" y="-295.26348876953125"/>
+      </node>
+      <node id="cousin" label="Cosyn">
+        <attvalues>
+          <attvalue for="Sex" value="UNKNOWN"/>
+          <attvalue for="Person group" value="false"/>
+          <attvalue for="Number of spoken words" value="111"/>
+          <attvalue for="rawSize" value="10.257267441860465"/>
+        </attvalues>
+        <viz:color r="153" g="153" b="153"/>
+        <viz:size value="10.257267441860465"/>
+        <viz:position x="18.501300811767578" y="303.80218505859375"/>
+      </node>
+      <node id="goods" label="Goods">
+        <attvalues>
+          <attvalue for="Sex" value="UNKNOWN"/>
+          <attvalue for="Person group" value="false"/>
+          <attvalue for="Number of spoken words" value="316"/>
+          <attvalue for="rawSize" value="11.151162790697674"/>
+        </attvalues>
+        <viz:color r="153" g="153" b="153"/>
+        <viz:size value="11.151162790697674"/>
+        <viz:position x="-310.75506591796875" y="-22.63007164001465"/>
+      </node>
+      <node id="good_deeds" label="Good Dedes">
+        <attvalues>
+          <attvalue for="Sex" value="UNKNOWN"/>
+          <attvalue for="Person group" value="false"/>
+          <attvalue for="Number of spoken words" value="406"/>
+          <attvalue for="rawSize" value="11.543604651162791"/>
+        </attvalues>
+        <viz:color r="153" g="153" b="153"/>
+        <viz:size value="11.543604651162791"/>
+        <viz:position x="-240.4112548828125" y="-199.8627471923828"/>
+      </node>
+      <node id="knowledge" label="Knowledge">
+        <attvalues>
+          <attvalue for="Sex" value="UNKNOWN"/>
+          <attvalue for="Person group" value="false"/>
+          <attvalue for="Number of spoken words" value="464"/>
+          <attvalue for="rawSize" value="11.796511627906977"/>
+        </attvalues>
+        <viz:color r="153" g="153" b="153"/>
+        <viz:size value="11.796511627906977"/>
+        <viz:position x="-101.22703552246094" y="125.5974349975586"/>
+      </node>
+      <node id="confession" label="Confessyon">
+        <attvalues>
+          <attvalue for="Sex" value="UNKNOWN"/>
+          <attvalue for="Person group" value="false"/>
+          <attvalue for="Number of spoken words" value="165"/>
+          <attvalue for="rawSize" value="10.492732558139535"/>
+        </attvalues>
+        <viz:color r="153" g="153" b="153"/>
+        <viz:size value="10.492732558139535"/>
+        <viz:position x="-147.4147186279297" y="279.3238525390625"/>
+      </node>
+      <node id="beauty" label="Beaute">
+        <attvalues>
+          <attvalue for="Sex" value="UNKNOWN"/>
+          <attvalue for="Person group" value="false"/>
+          <attvalue for="Number of spoken words" value="78"/>
+          <attvalue for="rawSize" value="10.113372093023257"/>
+        </attvalues>
+        <viz:color r="153" g="153" b="153"/>
+        <viz:size value="10.113372093023257"/>
+        <viz:position x="-272.2890930175781" y="140.0510711669922"/>
+      </node>
+      <node id="strength" label="Strength">
+        <attvalues>
+          <attvalue for="Sex" value="UNKNOWN"/>
+          <attvalue for="Person group" value="false"/>
+          <attvalue for="Number of spoken words" value="152"/>
+          <attvalue for="rawSize" value="10.436046511627907"/>
+        </attvalues>
+        <viz:color r="153" g="153" b="153"/>
+        <viz:size value="10.436046511627907"/>
+        <viz:position x="158.1959991455078" y="-37.987632751464844"/>
+      </node>
+      <node id="discretion" label="Dyscretion">
+        <attvalues>
+          <attvalue for="Sex" value="UNKNOWN"/>
+          <attvalue for="Person group" value="false"/>
+          <attvalue for="Number of spoken words" value="64"/>
+          <attvalue for="rawSize" value="10.05232558139535"/>
+        </attvalues>
+        <viz:color r="153" g="153" b="153"/>
+        <viz:size value="10.05232558139535"/>
+        <viz:position x="3.8622519969940186" y="2.33903169631958"/>
+      </node>
+      <node id="five_wits" label="V. Wyttes">
+        <attvalues>
+          <attvalue for="Sex" value="UNKNOWN"/>
+          <attvalue for="Person group" value="false"/>
+          <attvalue for="Number of spoken words" value="353"/>
+          <attvalue for="rawSize" value="11.3125"/>
+        </attvalues>
+        <viz:color r="153" g="153" b="153"/>
+        <viz:size value="11.3125"/>
+        <viz:position x="222.42347717285156" y="-209.1715087890625"/>
+      </node>
+      <node id="angel" label="The Anguell">
+        <attvalues>
+          <attvalue for="Sex" value="UNKNOWN"/>
+          <attvalue for="Person group" value="false"/>
+          <attvalue for="Number of spoken words" value="52"/>
+          <attvalue for="rawSize" value="10"/>
+        </attvalues>
+        <viz:color r="153" g="153" b="153"/>
+        <viz:size value="10"/>
+        <viz:position x="191.38385009765625" y="257.14129638671875"/>
+      </node>
+      <node id="doctor" label="Doctour">
+        <attvalues>
+          <attvalue for="Sex" value="UNKNOWN"/>
+          <attvalue for="Person group" value="false"/>
+          <attvalue for="Number of spoken words" value="173"/>
+          <attvalue for="rawSize" value="10.527616279069768"/>
+        </attvalues>
+        <viz:color r="153" g="153" b="153"/>
+        <viz:size value="10.527616279069768"/>
+        <viz:position x="85.88502502441406" y="-304.3392333984375"/>
+      </node>
+    </nodes>
+    <edges>
+      <edge id="messenger|god" source="messenger" target="god" weight="6">
+        <attvalues>
+          <attvalue for="rawWeight" value="6"/>
+        </attvalues>
+        <viz:color r="204" g="204" b="204"/>
+      </edge>
+      <edge id="messenger|death" source="messenger" target="death" weight="6">
+        <attvalues>
+          <attvalue for="rawWeight" value="6"/>
+        </attvalues>
+        <viz:color r="204" g="204" b="204"/>
+      </edge>
+      <edge id="messenger|everyman" source="messenger" target="everyman" weight="6">
+        <attvalues>
+          <attvalue for="rawWeight" value="6"/>
+        </attvalues>
+        <viz:color r="204" g="204" b="204"/>
+      </edge>
+      <edge id="messenger|fellowship" source="messenger" target="fellowship" weight="6">
+        <attvalues>
+          <attvalue for="rawWeight" value="6"/>
+        </attvalues>
+        <viz:color r="204" g="204" b="204"/>
+      </edge>
+      <edge id="messenger|kindred" source="messenger" target="kindred" weight="6">
+        <attvalues>
+          <attvalue for="rawWeight" value="6"/>
+        </attvalues>
+        <viz:color r="204" g="204" b="204"/>
+      </edge>
+      <edge id="messenger|cousin" source="messenger" target="cousin" weight="6">
+        <attvalues>
+          <attvalue for="rawWeight" value="6"/>
+        </attvalues>
+        <viz:color r="204" g="204" b="204"/>
+      </edge>
+      <edge id="messenger|goods" source="messenger" target="goods" weight="6">
+        <attvalues>
+          <attvalue for="rawWeight" value="6"/>
+        </attvalues>
+        <viz:color r="204" g="204" b="204"/>
+      </edge>
+      <edge id="messenger|good_deeds" source="messenger" target="good_deeds" weight="6">
+        <attvalues>
+          <attvalue for="rawWeight" value="6"/>
+        </attvalues>
+        <viz:color r="204" g="204" b="204"/>
+      </edge>
+      <edge id="messenger|knowledge" source="messenger" target="knowledge" weight="6">
+        <attvalues>
+          <attvalue for="rawWeight" value="6"/>
+        </attvalues>
+        <viz:color r="204" g="204" b="204"/>
+      </edge>
+      <edge id="messenger|confession" source="messenger" target="confession" weight="6">
+        <attvalues>
+          <attvalue for="rawWeight" value="6"/>
+        </attvalues>
+        <viz:color r="204" g="204" b="204"/>
+      </edge>
+      <edge id="messenger|beauty" source="messenger" target="beauty" weight="6">
+        <attvalues>
+          <attvalue for="rawWeight" value="6"/>
+        </attvalues>
+        <viz:color r="204" g="204" b="204"/>
+      </edge>
+      <edge id="messenger|strength" source="messenger" target="strength" weight="6">
+        <attvalues>
+          <attvalue for="rawWeight" value="6"/>
+        </attvalues>
+        <viz:color r="204" g="204" b="204"/>
+      </edge>
+      <edge id="messenger|discretion" source="messenger" target="discretion" weight="6">
+        <attvalues>
+          <attvalue for="rawWeight" value="6"/>
+        </attvalues>
+        <viz:color r="204" g="204" b="204"/>
+      </edge>
+      <edge id="messenger|five_wits" source="messenger" target="five_wits" weight="6">
+        <attvalues>
+          <attvalue for="rawWeight" value="6"/>
+        </attvalues>
+        <viz:color r="204" g="204" b="204"/>
+      </edge>
+      <edge id="messenger|angel" source="messenger" target="angel" weight="6">
+        <attvalues>
+          <attvalue for="rawWeight" value="6"/>
+        </attvalues>
+        <viz:color r="204" g="204" b="204"/>
+      </edge>
+      <edge id="messenger|doctor" source="messenger" target="doctor" weight="6">
+        <attvalues>
+          <attvalue for="rawWeight" value="6"/>
+        </attvalues>
+        <viz:color r="204" g="204" b="204"/>
+      </edge>
+      <edge id="god|death" source="god" target="death" weight="6">
+        <attvalues>
+          <attvalue for="rawWeight" value="6"/>
+        </attvalues>
+        <viz:color r="204" g="204" b="204"/>
+      </edge>
+      <edge id="god|everyman" source="god" target="everyman" weight="6">
+        <attvalues>
+          <attvalue for="rawWeight" value="6"/>
+        </attvalues>
+        <viz:color r="204" g="204" b="204"/>
+      </edge>
+      <edge id="god|fellowship" source="god" target="fellowship" weight="6">
+        <attvalues>
+          <attvalue for="rawWeight" value="6"/>
+        </attvalues>
+        <viz:color r="204" g="204" b="204"/>
+      </edge>
+      <edge id="god|kindred" source="god" target="kindred" weight="6">
+        <attvalues>
+          <attvalue for="rawWeight" value="6"/>
+        </attvalues>
+        <viz:color r="204" g="204" b="204"/>
+      </edge>
+      <edge id="god|cousin" source="god" target="cousin" weight="6">
+        <attvalues>
+          <attvalue for="rawWeight" value="6"/>
+        </attvalues>
+        <viz:color r="204" g="204" b="204"/>
+      </edge>
+      <edge id="god|goods" source="god" target="goods" weight="6">
+        <attvalues>
+          <attvalue for="rawWeight" value="6"/>
+        </attvalues>
+        <viz:color r="204" g="204" b="204"/>
+      </edge>
+      <edge id="god|good_deeds" source="god" target="good_deeds" weight="6">
+        <attvalues>
+          <attvalue for="rawWeight" value="6"/>
+        </attvalues>
+        <viz:color r="204" g="204" b="204"/>
+      </edge>
+      <edge id="god|knowledge" source="god" target="knowledge" weight="6">
+        <attvalues>
+          <attvalue for="rawWeight" value="6"/>
+        </attvalues>
+        <viz:color r="204" g="204" b="204"/>
+      </edge>
+      <edge id="god|confession" source="god" target="confession" weight="6">
+        <attvalues>
+          <attvalue for="rawWeight" value="6"/>
+        </attvalues>
+        <viz:color r="204" g="204" b="204"/>
+      </edge>
+      <edge id="god|beauty" source="god" target="beauty" weight="6">
+        <attvalues>
+          <attvalue for="rawWeight" value="6"/>
+        </attvalues>
+        <viz:color r="204" g="204" b="204"/>
+      </edge>
+      <edge id="god|strength" source="god" target="strength" weight="6">
+        <attvalues>
+          <attvalue for="rawWeight" value="6"/>
+        </attvalues>
+        <viz:color r="204" g="204" b="204"/>
+      </edge>
+      <edge id="god|discretion" source="god" target="discretion" weight="6">
+        <attvalues>
+          <attvalue for="rawWeight" value="6"/>
+        </attvalues>
+        <viz:color r="204" g="204" b="204"/>
+      </edge>
+      <edge id="god|five_wits" source="god" target="five_wits" weight="6">
+        <attvalues>
+          <attvalue for="rawWeight" value="6"/>
+        </attvalues>
+        <viz:color r="204" g="204" b="204"/>
+      </edge>
+      <edge id="god|angel" source="god" target="angel" weight="6">
+        <attvalues>
+          <attvalue for="rawWeight" value="6"/>
+        </attvalues>
+        <viz:color r="204" g="204" b="204"/>
+      </edge>
+      <edge id="god|doctor" source="god" target="doctor" weight="6">
+        <attvalues>
+          <attvalue for="rawWeight" value="6"/>
+        </attvalues>
+        <viz:color r="204" g="204" b="204"/>
+      </edge>
+      <edge id="death|everyman" source="death" target="everyman" weight="6">
+        <attvalues>
+          <attvalue for="rawWeight" value="6"/>
+        </attvalues>
+        <viz:color r="204" g="204" b="204"/>
+      </edge>
+      <edge id="death|fellowship" source="death" target="fellowship" weight="6">
+        <attvalues>
+          <attvalue for="rawWeight" value="6"/>
+        </attvalues>
+        <viz:color r="204" g="204" b="204"/>
+      </edge>
+      <edge id="death|kindred" source="death" target="kindred" weight="6">
+        <attvalues>
+          <attvalue for="rawWeight" value="6"/>
+        </attvalues>
+        <viz:color r="204" g="204" b="204"/>
+      </edge>
+      <edge id="death|cousin" source="death" target="cousin" weight="6">
+        <attvalues>
+          <attvalue for="rawWeight" value="6"/>
+        </attvalues>
+        <viz:color r="204" g="204" b="204"/>
+      </edge>
+      <edge id="death|goods" source="death" target="goods" weight="6">
+        <attvalues>
+          <attvalue for="rawWeight" value="6"/>
+        </attvalues>
+        <viz:color r="204" g="204" b="204"/>
+      </edge>
+      <edge id="death|good_deeds" source="death" target="good_deeds" weight="6">
+        <attvalues>
+          <attvalue for="rawWeight" value="6"/>
+        </attvalues>
+        <viz:color r="204" g="204" b="204"/>
+      </edge>
+      <edge id="death|knowledge" source="death" target="knowledge" weight="6">
+        <attvalues>
+          <attvalue for="rawWeight" value="6"/>
+        </attvalues>
+        <viz:color r="204" g="204" b="204"/>
+      </edge>
+      <edge id="death|confession" source="death" target="confession" weight="6">
+        <attvalues>
+          <attvalue for="rawWeight" value="6"/>
+        </attvalues>
+        <viz:color r="204" g="204" b="204"/>
+      </edge>
+      <edge id="death|beauty" source="death" target="beauty" weight="6">
+        <attvalues>
+          <attvalue for="rawWeight" value="6"/>
+        </attvalues>
+        <viz:color r="204" g="204" b="204"/>
+      </edge>
+      <edge id="death|strength" source="death" target="strength" weight="6">
+        <attvalues>
+          <attvalue for="rawWeight" value="6"/>
+        </attvalues>
+        <viz:color r="204" g="204" b="204"/>
+      </edge>
+      <edge id="death|discretion" source="death" target="discretion" weight="6">
+        <attvalues>
+          <attvalue for="rawWeight" value="6"/>
+        </attvalues>
+        <viz:color r="204" g="204" b="204"/>
+      </edge>
+      <edge id="death|five_wits" source="death" target="five_wits" weight="6">
+        <attvalues>
+          <attvalue for="rawWeight" value="6"/>
+        </attvalues>
+        <viz:color r="204" g="204" b="204"/>
+      </edge>
+      <edge id="death|angel" source="death" target="angel" weight="6">
+        <attvalues>
+          <attvalue for="rawWeight" value="6"/>
+        </attvalues>
+        <viz:color r="204" g="204" b="204"/>
+      </edge>
+      <edge id="death|doctor" source="death" target="doctor" weight="6">
+        <attvalues>
+          <attvalue for="rawWeight" value="6"/>
+        </attvalues>
+        <viz:color r="204" g="204" b="204"/>
+      </edge>
+      <edge id="everyman|fellowship" source="everyman" target="fellowship" weight="6">
+        <attvalues>
+          <attvalue for="rawWeight" value="6"/>
+        </attvalues>
+        <viz:color r="204" g="204" b="204"/>
+      </edge>
+      <edge id="everyman|kindred" source="everyman" target="kindred" weight="6">
+        <attvalues>
+          <attvalue for="rawWeight" value="6"/>
+        </attvalues>
+        <viz:color r="204" g="204" b="204"/>
+      </edge>
+      <edge id="everyman|cousin" source="everyman" target="cousin" weight="6">
+        <attvalues>
+          <attvalue for="rawWeight" value="6"/>
+        </attvalues>
+        <viz:color r="204" g="204" b="204"/>
+      </edge>
+      <edge id="everyman|goods" source="everyman" target="goods" weight="6">
+        <attvalues>
+          <attvalue for="rawWeight" value="6"/>
+        </attvalues>
+        <viz:color r="204" g="204" b="204"/>
+      </edge>
+      <edge id="everyman|good_deeds" source="everyman" target="good_deeds" weight="6">
+        <attvalues>
+          <attvalue for="rawWeight" value="6"/>
+        </attvalues>
+        <viz:color r="204" g="204" b="204"/>
+      </edge>
+      <edge id="everyman|knowledge" source="everyman" target="knowledge" weight="6">
+        <attvalues>
+          <attvalue for="rawWeight" value="6"/>
+        </attvalues>
+        <viz:color r="204" g="204" b="204"/>
+      </edge>
+      <edge id="everyman|confession" source="everyman" target="confession" weight="6">
+        <attvalues>
+          <attvalue for="rawWeight" value="6"/>
+        </attvalues>
+        <viz:color r="204" g="204" b="204"/>
+      </edge>
+      <edge id="everyman|beauty" source="everyman" target="beauty" weight="6">
+        <attvalues>
+          <attvalue for="rawWeight" value="6"/>
+        </attvalues>
+        <viz:color r="204" g="204" b="204"/>
+      </edge>
+      <edge id="everyman|strength" source="everyman" target="strength" weight="6">
+        <attvalues>
+          <attvalue for="rawWeight" value="6"/>
+        </attvalues>
+        <viz:color r="204" g="204" b="204"/>
+      </edge>
+      <edge id="everyman|discretion" source="everyman" target="discretion" weight="6">
+        <attvalues>
+          <attvalue for="rawWeight" value="6"/>
+        </attvalues>
+        <viz:color r="204" g="204" b="204"/>
+      </edge>
+      <edge id="everyman|five_wits" source="everyman" target="five_wits" weight="6">
+        <attvalues>
+          <attvalue for="rawWeight" value="6"/>
+        </attvalues>
+        <viz:color r="204" g="204" b="204"/>
+      </edge>
+      <edge id="everyman|angel" source="everyman" target="angel" weight="6">
+        <attvalues>
+          <attvalue for="rawWeight" value="6"/>
+        </attvalues>
+        <viz:color r="204" g="204" b="204"/>
+      </edge>
+      <edge id="everyman|doctor" source="everyman" target="doctor" weight="6">
+        <attvalues>
+          <attvalue for="rawWeight" value="6"/>
+        </attvalues>
+        <viz:color r="204" g="204" b="204"/>
+      </edge>
+      <edge id="fellowship|kindred" source="fellowship" target="kindred" weight="6">
+        <attvalues>
+          <attvalue for="rawWeight" value="6"/>
+        </attvalues>
+        <viz:color r="204" g="204" b="204"/>
+      </edge>
+      <edge id="fellowship|cousin" source="fellowship" target="cousin" weight="6">
+        <attvalues>
+          <attvalue for="rawWeight" value="6"/>
+        </attvalues>
+        <viz:color r="204" g="204" b="204"/>
+      </edge>
+      <edge id="fellowship|goods" source="fellowship" target="goods" weight="6">
+        <attvalues>
+          <attvalue for="rawWeight" value="6"/>
+        </attvalues>
+        <viz:color r="204" g="204" b="204"/>
+      </edge>
+      <edge id="fellowship|good_deeds" source="fellowship" target="good_deeds" weight="6">
+        <attvalues>
+          <attvalue for="rawWeight" value="6"/>
+        </attvalues>
+        <viz:color r="204" g="204" b="204"/>
+      </edge>
+      <edge id="fellowship|knowledge" source="fellowship" target="knowledge" weight="6">
+        <attvalues>
+          <attvalue for="rawWeight" value="6"/>
+        </attvalues>
+        <viz:color r="204" g="204" b="204"/>
+      </edge>
+      <edge id="fellowship|confession" source="fellowship" target="confession" weight="6">
+        <attvalues>
+          <attvalue for="rawWeight" value="6"/>
+        </attvalues>
+        <viz:color r="204" g="204" b="204"/>
+      </edge>
+      <edge id="fellowship|beauty" source="fellowship" target="beauty" weight="6">
+        <attvalues>
+          <attvalue for="rawWeight" value="6"/>
+        </attvalues>
+        <viz:color r="204" g="204" b="204"/>
+      </edge>
+      <edge id="fellowship|strength" source="fellowship" target="strength" weight="6">
+        <attvalues>
+          <attvalue for="rawWeight" value="6"/>
+        </attvalues>
+        <viz:color r="204" g="204" b="204"/>
+      </edge>
+      <edge id="fellowship|discretion" source="fellowship" target="discretion" weight="6">
+        <attvalues>
+          <attvalue for="rawWeight" value="6"/>
+        </attvalues>
+        <viz:color r="204" g="204" b="204"/>
+      </edge>
+      <edge id="fellowship|five_wits" source="fellowship" target="five_wits" weight="6">
+        <attvalues>
+          <attvalue for="rawWeight" value="6"/>
+        </attvalues>
+        <viz:color r="204" g="204" b="204"/>
+      </edge>
+      <edge id="fellowship|angel" source="fellowship" target="angel" weight="6">
+        <attvalues>
+          <attvalue for="rawWeight" value="6"/>
+        </attvalues>
+        <viz:color r="204" g="204" b="204"/>
+      </edge>
+      <edge id="fellowship|doctor" source="fellowship" target="doctor" weight="6">
+        <attvalues>
+          <attvalue for="rawWeight" value="6"/>
+        </attvalues>
+        <viz:color r="204" g="204" b="204"/>
+      </edge>
+      <edge id="kindred|cousin" source="kindred" target="cousin" weight="6">
+        <attvalues>
+          <attvalue for="rawWeight" value="6"/>
+        </attvalues>
+        <viz:color r="204" g="204" b="204"/>
+      </edge>
+      <edge id="kindred|goods" source="kindred" target="goods" weight="6">
+        <attvalues>
+          <attvalue for="rawWeight" value="6"/>
+        </attvalues>
+        <viz:color r="204" g="204" b="204"/>
+      </edge>
+      <edge id="kindred|good_deeds" source="kindred" target="good_deeds" weight="6">
+        <attvalues>
+          <attvalue for="rawWeight" value="6"/>
+        </attvalues>
+        <viz:color r="204" g="204" b="204"/>
+      </edge>
+      <edge id="kindred|knowledge" source="kindred" target="knowledge" weight="6">
+        <attvalues>
+          <attvalue for="rawWeight" value="6"/>
+        </attvalues>
+        <viz:color r="204" g="204" b="204"/>
+      </edge>
+      <edge id="kindred|confession" source="kindred" target="confession" weight="6">
+        <attvalues>
+          <attvalue for="rawWeight" value="6"/>
+        </attvalues>
+        <viz:color r="204" g="204" b="204"/>
+      </edge>
+      <edge id="kindred|beauty" source="kindred" target="beauty" weight="6">
+        <attvalues>
+          <attvalue for="rawWeight" value="6"/>
+        </attvalues>
+        <viz:color r="204" g="204" b="204"/>
+      </edge>
+      <edge id="kindred|strength" source="kindred" target="strength" weight="6">
+        <attvalues>
+          <attvalue for="rawWeight" value="6"/>
+        </attvalues>
+        <viz:color r="204" g="204" b="204"/>
+      </edge>
+      <edge id="kindred|discretion" source="kindred" target="discretion" weight="6">
+        <attvalues>
+          <attvalue for="rawWeight" value="6"/>
+        </attvalues>
+        <viz:color r="204" g="204" b="204"/>
+      </edge>
+      <edge id="kindred|five_wits" source="kindred" target="five_wits" weight="6">
+        <attvalues>
+          <attvalue for="rawWeight" value="6"/>
+        </attvalues>
+        <viz:color r="204" g="204" b="204"/>
+      </edge>
+      <edge id="kindred|angel" source="kindred" target="angel" weight="6">
+        <attvalues>
+          <attvalue for="rawWeight" value="6"/>
+        </attvalues>
+        <viz:color r="204" g="204" b="204"/>
+      </edge>
+      <edge id="kindred|doctor" source="kindred" target="doctor" weight="6">
+        <attvalues>
+          <attvalue for="rawWeight" value="6"/>
+        </attvalues>
+        <viz:color r="204" g="204" b="204"/>
+      </edge>
+      <edge id="cousin|goods" source="cousin" target="goods" weight="6">
+        <attvalues>
+          <attvalue for="rawWeight" value="6"/>
+        </attvalues>
+        <viz:color r="204" g="204" b="204"/>
+      </edge>
+      <edge id="cousin|good_deeds" source="cousin" target="good_deeds" weight="6">
+        <attvalues>
+          <attvalue for="rawWeight" value="6"/>
+        </attvalues>
+        <viz:color r="204" g="204" b="204"/>
+      </edge>
+      <edge id="cousin|knowledge" source="cousin" target="knowledge" weight="6">
+        <attvalues>
+          <attvalue for="rawWeight" value="6"/>
+        </attvalues>
+        <viz:color r="204" g="204" b="204"/>
+      </edge>
+      <edge id="cousin|confession" source="cousin" target="confession" weight="6">
+        <attvalues>
+          <attvalue for="rawWeight" value="6"/>
+        </attvalues>
+        <viz:color r="204" g="204" b="204"/>
+      </edge>
+      <edge id="cousin|beauty" source="cousin" target="beauty" weight="6">
+        <attvalues>
+          <attvalue for="rawWeight" value="6"/>
+        </attvalues>
+        <viz:color r="204" g="204" b="204"/>
+      </edge>
+      <edge id="cousin|strength" source="cousin" target="strength" weight="6">
+        <attvalues>
+          <attvalue for="rawWeight" value="6"/>
+        </attvalues>
+        <viz:color r="204" g="204" b="204"/>
+      </edge>
+      <edge id="cousin|discretion" source="cousin" target="discretion" weight="6">
+        <attvalues>
+          <attvalue for="rawWeight" value="6"/>
+        </attvalues>
+        <viz:color r="204" g="204" b="204"/>
+      </edge>
+      <edge id="cousin|five_wits" source="cousin" target="five_wits" weight="6">
+        <attvalues>
+          <attvalue for="rawWeight" value="6"/>
+        </attvalues>
+        <viz:color r="204" g="204" b="204"/>
+      </edge>
+      <edge id="cousin|angel" source="cousin" target="angel" weight="6">
+        <attvalues>
+          <attvalue for="rawWeight" value="6"/>
+        </attvalues>
+        <viz:color r="204" g="204" b="204"/>
+      </edge>
+      <edge id="cousin|doctor" source="cousin" target="doctor" weight="6">
+        <attvalues>
+          <attvalue for="rawWeight" value="6"/>
+        </attvalues>
+        <viz:color r="204" g="204" b="204"/>
+      </edge>
+      <edge id="goods|good_deeds" source="goods" target="good_deeds" weight="6">
+        <attvalues>
+          <attvalue for="rawWeight" value="6"/>
+        </attvalues>
+        <viz:color r="204" g="204" b="204"/>
+      </edge>
+      <edge id="goods|knowledge" source="goods" target="knowledge" weight="6">
+        <attvalues>
+          <attvalue for="rawWeight" value="6"/>
+        </attvalues>
+        <viz:color r="204" g="204" b="204"/>
+      </edge>
+      <edge id="goods|confession" source="goods" target="confession" weight="6">
+        <attvalues>
+          <attvalue for="rawWeight" value="6"/>
+        </attvalues>
+        <viz:color r="204" g="204" b="204"/>
+      </edge>
+      <edge id="goods|beauty" source="goods" target="beauty" weight="6">
+        <attvalues>
+          <attvalue for="rawWeight" value="6"/>
+        </attvalues>
+        <viz:color r="204" g="204" b="204"/>
+      </edge>
+      <edge id="goods|strength" source="goods" target="strength" weight="6">
+        <attvalues>
+          <attvalue for="rawWeight" value="6"/>
+        </attvalues>
+        <viz:color r="204" g="204" b="204"/>
+      </edge>
+      <edge id="goods|discretion" source="goods" target="discretion" weight="6">
+        <attvalues>
+          <attvalue for="rawWeight" value="6"/>
+        </attvalues>
+        <viz:color r="204" g="204" b="204"/>
+      </edge>
+      <edge id="goods|five_wits" source="goods" target="five_wits" weight="6">
+        <attvalues>
+          <attvalue for="rawWeight" value="6"/>
+        </attvalues>
+        <viz:color r="204" g="204" b="204"/>
+      </edge>
+      <edge id="goods|angel" source="goods" target="angel" weight="6">
+        <attvalues>
+          <attvalue for="rawWeight" value="6"/>
+        </attvalues>
+        <viz:color r="204" g="204" b="204"/>
+      </edge>
+      <edge id="goods|doctor" source="goods" target="doctor" weight="6">
+        <attvalues>
+          <attvalue for="rawWeight" value="6"/>
+        </attvalues>
+        <viz:color r="204" g="204" b="204"/>
+      </edge>
+      <edge id="good_deeds|knowledge" source="good_deeds" target="knowledge" weight="6">
+        <attvalues>
+          <attvalue for="rawWeight" value="6"/>
+        </attvalues>
+        <viz:color r="204" g="204" b="204"/>
+      </edge>
+      <edge id="good_deeds|confession" source="good_deeds" target="confession" weight="6">
+        <attvalues>
+          <attvalue for="rawWeight" value="6"/>
+        </attvalues>
+        <viz:color r="204" g="204" b="204"/>
+      </edge>
+      <edge id="good_deeds|beauty" source="good_deeds" target="beauty" weight="6">
+        <attvalues>
+          <attvalue for="rawWeight" value="6"/>
+        </attvalues>
+        <viz:color r="204" g="204" b="204"/>
+      </edge>
+      <edge id="good_deeds|strength" source="good_deeds" target="strength" weight="6">
+        <attvalues>
+          <attvalue for="rawWeight" value="6"/>
+        </attvalues>
+        <viz:color r="204" g="204" b="204"/>
+      </edge>
+      <edge id="good_deeds|discretion" source="good_deeds" target="discretion" weight="6">
+        <attvalues>
+          <attvalue for="rawWeight" value="6"/>
+        </attvalues>
+        <viz:color r="204" g="204" b="204"/>
+      </edge>
+      <edge id="good_deeds|five_wits" source="good_deeds" target="five_wits" weight="6">
+        <attvalues>
+          <attvalue for="rawWeight" value="6"/>
+        </attvalues>
+        <viz:color r="204" g="204" b="204"/>
+      </edge>
+      <edge id="good_deeds|angel" source="good_deeds" target="angel" weight="6">
+        <attvalues>
+          <attvalue for="rawWeight" value="6"/>
+        </attvalues>
+        <viz:color r="204" g="204" b="204"/>
+      </edge>
+      <edge id="good_deeds|doctor" source="good_deeds" target="doctor" weight="6">
+        <attvalues>
+          <attvalue for="rawWeight" value="6"/>
+        </attvalues>
+        <viz:color r="204" g="204" b="204"/>
+      </edge>
+      <edge id="knowledge|confession" source="knowledge" target="confession" weight="6">
+        <attvalues>
+          <attvalue for="rawWeight" value="6"/>
+        </attvalues>
+        <viz:color r="204" g="204" b="204"/>
+      </edge>
+      <edge id="knowledge|beauty" source="knowledge" target="beauty" weight="6">
+        <attvalues>
+          <attvalue for="rawWeight" value="6"/>
+        </attvalues>
+        <viz:color r="204" g="204" b="204"/>
+      </edge>
+      <edge id="knowledge|strength" source="knowledge" target="strength" weight="6">
+        <attvalues>
+          <attvalue for="rawWeight" value="6"/>
+        </attvalues>
+        <viz:color r="204" g="204" b="204"/>
+      </edge>
+      <edge id="knowledge|discretion" source="knowledge" target="discretion" weight="6">
+        <attvalues>
+          <attvalue for="rawWeight" value="6"/>
+        </attvalues>
+        <viz:color r="204" g="204" b="204"/>
+      </edge>
+      <edge id="knowledge|five_wits" source="knowledge" target="five_wits" weight="6">
+        <attvalues>
+          <attvalue for="rawWeight" value="6"/>
+        </attvalues>
+        <viz:color r="204" g="204" b="204"/>
+      </edge>
+      <edge id="knowledge|angel" source="knowledge" target="angel" weight="6">
+        <attvalues>
+          <attvalue for="rawWeight" value="6"/>
+        </attvalues>
+        <viz:color r="204" g="204" b="204"/>
+      </edge>
+      <edge id="knowledge|doctor" source="knowledge" target="doctor" weight="6">
+        <attvalues>
+          <attvalue for="rawWeight" value="6"/>
+        </attvalues>
+        <viz:color r="204" g="204" b="204"/>
+      </edge>
+      <edge id="confession|beauty" source="confession" target="beauty" weight="6">
+        <attvalues>
+          <attvalue for="rawWeight" value="6"/>
+        </attvalues>
+        <viz:color r="204" g="204" b="204"/>
+      </edge>
+      <edge id="confession|strength" source="confession" target="strength" weight="6">
+        <attvalues>
+          <attvalue for="rawWeight" value="6"/>
+        </attvalues>
+        <viz:color r="204" g="204" b="204"/>
+      </edge>
+      <edge id="confession|discretion" source="confession" target="discretion" weight="6">
+        <attvalues>
+          <attvalue for="rawWeight" value="6"/>
+        </attvalues>
+        <viz:color r="204" g="204" b="204"/>
+      </edge>
+      <edge id="confession|five_wits" source="confession" target="five_wits" weight="6">
+        <attvalues>
+          <attvalue for="rawWeight" value="6"/>
+        </attvalues>
+        <viz:color r="204" g="204" b="204"/>
+      </edge>
+      <edge id="confession|angel" source="confession" target="angel" weight="6">
+        <attvalues>
+          <attvalue for="rawWeight" value="6"/>
+        </attvalues>
+        <viz:color r="204" g="204" b="204"/>
+      </edge>
+      <edge id="confession|doctor" source="confession" target="doctor" weight="6">
+        <attvalues>
+          <attvalue for="rawWeight" value="6"/>
+        </attvalues>
+        <viz:color r="204" g="204" b="204"/>
+      </edge>
+      <edge id="beauty|strength" source="beauty" target="strength" weight="6">
+        <attvalues>
+          <attvalue for="rawWeight" value="6"/>
+        </attvalues>
+        <viz:color r="204" g="204" b="204"/>
+      </edge>
+      <edge id="beauty|discretion" source="beauty" target="discretion" weight="6">
+        <attvalues>
+          <attvalue for="rawWeight" value="6"/>
+        </attvalues>
+        <viz:color r="204" g="204" b="204"/>
+      </edge>
+      <edge id="beauty|five_wits" source="beauty" target="five_wits" weight="6">
+        <attvalues>
+          <attvalue for="rawWeight" value="6"/>
+        </attvalues>
+        <viz:color r="204" g="204" b="204"/>
+      </edge>
+      <edge id="beauty|angel" source="beauty" target="angel" weight="6">
+        <attvalues>
+          <attvalue for="rawWeight" value="6"/>
+        </attvalues>
+        <viz:color r="204" g="204" b="204"/>
+      </edge>
+      <edge id="beauty|doctor" source="beauty" target="doctor" weight="6">
+        <attvalues>
+          <attvalue for="rawWeight" value="6"/>
+        </attvalues>
+        <viz:color r="204" g="204" b="204"/>
+      </edge>
+      <edge id="strength|discretion" source="strength" target="discretion" weight="6">
+        <attvalues>
+          <attvalue for="rawWeight" value="6"/>
+        </attvalues>
+        <viz:color r="204" g="204" b="204"/>
+      </edge>
+      <edge id="strength|five_wits" source="strength" target="five_wits" weight="6">
+        <attvalues>
+          <attvalue for="rawWeight" value="6"/>
+        </attvalues>
+        <viz:color r="204" g="204" b="204"/>
+      </edge>
+      <edge id="strength|angel" source="strength" target="angel" weight="6">
+        <attvalues>
+          <attvalue for="rawWeight" value="6"/>
+        </attvalues>
+        <viz:color r="204" g="204" b="204"/>
+      </edge>
+      <edge id="strength|doctor" source="strength" target="doctor" weight="6">
+        <attvalues>
+          <attvalue for="rawWeight" value="6"/>
+        </attvalues>
+        <viz:color r="204" g="204" b="204"/>
+      </edge>
+      <edge id="discretion|five_wits" source="discretion" target="five_wits" weight="6">
+        <attvalues>
+          <attvalue for="rawWeight" value="6"/>
+        </attvalues>
+        <viz:color r="204" g="204" b="204"/>
+      </edge>
+      <edge id="discretion|angel" source="discretion" target="angel" weight="6">
+        <attvalues>
+          <attvalue for="rawWeight" value="6"/>
+        </attvalues>
+        <viz:color r="204" g="204" b="204"/>
+      </edge>
+      <edge id="discretion|doctor" source="discretion" target="doctor" weight="6">
+        <attvalues>
+          <attvalue for="rawWeight" value="6"/>
+        </attvalues>
+        <viz:color r="204" g="204" b="204"/>
+      </edge>
+      <edge id="five_wits|angel" source="five_wits" target="angel" weight="6">
+        <attvalues>
+          <attvalue for="rawWeight" value="6"/>
+        </attvalues>
+        <viz:color r="204" g="204" b="204"/>
+      </edge>
+      <edge id="five_wits|doctor" source="five_wits" target="doctor" weight="6">
+        <attvalues>
+          <attvalue for="rawWeight" value="6"/>
+        </attvalues>
+        <viz:color r="204" g="204" b="204"/>
+      </edge>
+      <edge id="angel|doctor" source="angel" target="doctor" weight="6">
+        <attvalues>
+          <attvalue for="rawWeight" value="6"/>
+        </attvalues>
+        <viz:color r="204" g="204" b="204"/>
+      </edge>
+    </edges>
+  </graph>
+</gexf>
